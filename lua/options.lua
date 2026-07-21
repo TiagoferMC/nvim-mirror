@@ -73,9 +73,9 @@ vim.o.backup = true -- Create backup for files
 vim.o.backupcopy = "yes" -- Copy the original file to backupdir and overwrite it
 
 -- General tab settings
-vim.o.tabstop = 2 -- Number of visual spaces per TAB
-vim.o.softtabstop = 2 -- Number of spaces in tab when editing
-vim.o.shiftwidth = 2 -- Number of spaces to use for autoindent
+vim.o.tabstop = 4 -- Number of visual spaces per TAB
+vim.o.softtabstop = 4 -- Number of spaces in tab when editing
+vim.o.shiftwidth = 4 -- Number of spaces to use for autoindent
 vim.o.expandtab = true -- Expand tab to spaces so that tabs are spaces
 
 -- Set matching pairs of characters and highlight matching brackets
