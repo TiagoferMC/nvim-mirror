@@ -122,7 +122,7 @@ vim.o.wildmode = "list:longest"
 vim.o.scrolloff = 5
 
 -- Use mouse to select and resize windows, etc.
-vim.o.mouse = "n"
+vim.o.mouse = "a"
 vim.o.mousemodel = "popup" -- Set the behaviour of mouse
 vim.o.mousescroll = { "ver:1", "hor:0" }
 
