@@ -223,7 +223,7 @@ vim.o.guicursor =
   "n-v:block-Cursor/lCursor,i-c-ci-ve:ver50-blinkwait50-blinkoff100-blinkon175-Cursor2/lCursor2,r-cr:hor20,o:hor20"
 
 vim.o.signcolumn = "yes:1"
-vim.o.colorcolumn = "100"
+vim.o.colorcolumn = "81"
 
 -- Remove certain character from file name pattern matching
 vim.opt.isfname:remove { "=", "," }
