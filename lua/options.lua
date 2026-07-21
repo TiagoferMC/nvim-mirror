@@ -91,7 +91,7 @@ vim.opt.matchpairs:append {
 
 -- Show line number and relative line number
 vim.o.number = true
-vim.o.relativenumber = true
+vim.o.relativenumber = false
 
 -- Ignore case in general, but become case-sensitive when uppercase is present
 vim.o.ignorecase = true
