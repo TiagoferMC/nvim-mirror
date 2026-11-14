@@ -249,3 +249,5 @@ vim.o.wrap = false -- Do not wrap
 vim.o.ruler = false
 
 vim.o.showcmdloc = "statusline"
+
+vim.o.inccommand = "split"
