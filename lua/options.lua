@@ -116,7 +116,9 @@ vim.o.linebreak = true
 vim.o.showbreak = "↪"
 
 -- List all matches and complete till longest common string
-vim.o.wildmode = "list:longest"
+vim.o.wildmenu = true
+vim.o.wildmode = "longest:full,full"
+vim.o.wildcharm = ('<Tab>'):byte()
 
 -- Minimum lines to keep above and below cursor when scrolling down/up
 vim.o.scrolloff = 5
