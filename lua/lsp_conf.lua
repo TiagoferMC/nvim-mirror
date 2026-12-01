@@ -115,6 +115,17 @@ vim.lsp.config("*", {
   },
 })
 
+vim.lsp.config("rust_analyzer", {
+  settings = {
+    ["rust-analyzer"] = {
+      cargo = {
+        targetDir = true,
+      },
+    },
+  },
+})
+
+vim.lsp.enable("rust_analyzer")
 -- A mapping from lsp server name to the executable name
 local enabled_lsp_servers = {
   bashls = { exe = "bash-language-server", optional = true },
