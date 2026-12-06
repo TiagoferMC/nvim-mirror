@@ -1011,6 +1011,15 @@ local plugin_specs = {
       },
     },
   },
+  {"nvim-neorg/lua-utils.nvim"},
+  {"pysan3/pathlib.nvim"},
+  {"nvim-neotest/nvim-nio"},
+  {
+    "nvim-neorg/neorg",
+    lazy = false, -- Disable lazy loading as some `lazy.nvim` distributions set `lazy = true` by default
+    version = "*", -- Pin Neorg to the latest stable release
+    config = true,
+  },
 }
 
 if completion_engine == "nvim-cmp" then
