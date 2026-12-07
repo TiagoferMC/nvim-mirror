@@ -10,8 +10,8 @@ require("blink.cmp").setup {
     ["<S-Tab>"] = { "select_prev", "fallback" },
     ["<Down>"] = { "select_next", "fallback" },
     ["<Up>"] = { "select_prev", "fallback" },
-    ["<C-U>"] = { "scroll_documentation_up", "fallback" },
-    ["<C-D>"] = { "scroll_documentation_down", "fallback" },
+    ["<C-Z>"] = { "scroll_documentation_up", "fallback" },
+    ["<C-X>"] = { "scroll_documentation_down", "fallback" },
   },
 
   appearance = {
@@ -136,7 +136,7 @@ require("blink.cmp").setup {
           if cmp.is_visible() then
             return cmp.select_next()
           end
-          return cmp.show({ providers = { "cmdline" } })
+          return cmp.show { providers = { "cmdline" } }
         end,
         "fallback",
       },
