@@ -123,7 +123,8 @@ function! utils#CaptureCommandOutput(command) abort
   redir END
 
   "create a scratch buffer for dumping the text, ref: https://vi.stackexchange.com/a/11311/15292.
-  tabnew | setlocal buftype=nofile bufhidden=wipe nobuflisted noswapfile
+  "tabnew | setlocal buftype=nofile bufhidden=wipe nobuflisted noswapfile
+  botright new | setlocal buftype=nofile bufhidden=wipe nobuflisted noswapfile
 
   let l:lines = split(@m, '\n')
   call nvim_buf_set_lines(0, 0, 0, 0, l:lines)
