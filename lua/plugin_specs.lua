@@ -1011,9 +1011,9 @@ local plugin_specs = {
       },
     },
   },
-  {"nvim-neorg/lua-utils.nvim"},
-  {"pysan3/pathlib.nvim"},
-  {"nvim-neotest/nvim-nio"},
+  { "nvim-neorg/lua-utils.nvim" },
+  { "pysan3/pathlib.nvim" },
+  { "nvim-neotest/nvim-nio" },
   {
     "nvim-neorg/neorg",
     lazy = false, -- Disable lazy loading as some `lazy.nvim` distributions set `lazy = true` by default
@@ -1024,19 +1024,27 @@ local plugin_specs = {
     "smoka7/multicursors.nvim",
     event = "VeryLazy",
     dependencies = {
-        'nvimtools/hydra.nvim',
+      "nvimtools/hydra.nvim",
     },
     opts = {},
-    cmd = { 'MCstart', 'MCvisual', 'MCclear', 'MCpattern', 'MCvisualPattern', 'MCunderCursor' },
+    cmd = {
+      "MCstart",
+      "MCvisual",
+      "MCclear",
+      "MCpattern",
+      "MCvisualPattern",
+      "MCunderCursor",
+    },
     keys = {
-            {
-                mode = { 'v', 'n' },
-                '<Leader>m',
-                '<cmd>MCstart<cr>',
-                desc = 'Create a selection for selected text or word under the cursor',
-            },
-        },
+      {
+        mode = { "v", "n" },
+        "<Leader>m",
+        "<cmd>MCstart<cr>",
+        desc = "Create a selection for selected text or word under the cursor",
+      },
+    },
   },
+  { "tpope/vim-abolish" },
 }
 
 if completion_engine == "nvim-cmp" then
