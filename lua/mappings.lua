@@ -228,20 +228,16 @@ keymap.set(
 
 -- Do not move my cursor when joining lines.
 keymap.set("n", "J", function()
-  vim.cmd([[
-      normal! mzJ`z
-      delmarks z
-    ]])
+  vim.cmd(("normal! mz%dJ`z"):format(vim.v.count1))
+  vim.cmd("delmarks z")
 end, {
   desc = "join lines without moving cursor",
 })
 
 keymap.set("n", "gJ", function()
   -- we must use `normal!`, otherwise it will trigger recursive mapping
-  vim.cmd([[
-      normal! mzgJ`z
-      delmarks z
-    ]])
+  vim.cmd(("normal! mz%dgJ`z"):format(vim.v.count1))
+  vim.cmd("delmarks z")
 end, {
   desc = "join lines without moving cursor",
 })
