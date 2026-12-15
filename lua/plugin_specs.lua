@@ -1018,6 +1018,16 @@ local plugin_specs = {
     "nvim-neorg/neorg",
     lazy = false, -- Disable lazy loading as some `lazy.nvim` distributions set `lazy = true` by default
     version = "*", -- Pin Neorg to the latest stable release
+    init = function()
+      local rocks = vim.fn.stdpath("data") .. "/lazy-rocks"
+      package.cpath = package.cpath
+        .. ";"
+        .. rocks
+        .. "/tree-sitter-norg/lib/lua/5.1/?.so"
+        .. ";"
+        .. rocks
+        .. "/tree-sitter-norg-meta/lib/lua/5.1/?.so"
+    end,
     config = true,
   },
   {
