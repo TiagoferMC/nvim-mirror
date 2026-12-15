@@ -869,7 +869,7 @@ local plugin_specs = {
        let g:ale_fixers = {
 \          '*': [ 'trim_whitespace' ],
 \          'lua': [ 'stylua' ],
-\          'python': [ 'isort', 'black' ],
+\          'python': [ 'isort', 'black', 'remove_trailing_lines' ],
 \          'rust': [ 'rustfmt' ],
 \          'yaml': [ 'remove_trailing_lines' ],
 \          'c': [ 'clang-format' ],
