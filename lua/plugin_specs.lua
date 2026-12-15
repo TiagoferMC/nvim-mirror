@@ -1078,8 +1078,8 @@ require("lazy").setup {
     title_pos = "center",
   },
   rocks = {
-    enabled = false,
-    hererocks = false,
+    enabled = true,
+    hererocks = true,
   },
 }
 
