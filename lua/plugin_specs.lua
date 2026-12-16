@@ -899,21 +899,21 @@ local plugin_specs = {
     "fedepujol/move.nvim",
     keys = {
       -- Normal Mode
-      { "<M-j>", ":MoveLine(1)<CR>", desc = "Move Line Up" },
-      { "<M-Down>", ":MoveLine(1)<CR>", desc = "Move Line Up" },
+      { "<C-M-j>", ":MoveLine(1)<CR>", desc = "Move Line Up" },
+      { "<C-M-Down>", ":MoveLine(1)<CR>", desc = "Move Line Up" },
 
-      { "<M-k>", ":MoveLine(-1)<CR>", desc = "Move Line Down" },
-      { "<M-Up>", ":MoveLine(-1)<CR>", desc = "Move Line Down" },
+      { "<C-M-k>", ":MoveLine(-1)<CR>", desc = "Move Line Down" },
+      { "<C-M-Up>", ":MoveLine(-1)<CR>", desc = "Move Line Down" },
 
       {
-        "<M-h>",
+        "<C-M-h>",
         ":MoveHChar(-1)<CR>",
         mode = { "n" },
         desc = "Move Character Left",
       },
 
       {
-        "<M-l>",
+        "<C-M-l>",
         ":MoveHChar(1)<CR>",
         mode = { "n" },
         desc = "Move Character Right",
@@ -947,52 +947,52 @@ local plugin_specs = {
 
       -- Visual Mode
       {
-        "<M-j>",
+        "<C-M-j>",
         ":MoveBlock(1)<CR>",
         mode = { "v" },
         desc = "Move Block Up",
       },
       {
-        "<M-Down>",
+        "<C-M-Down>",
         ":MoveBlock(1)<CR>",
         mode = { "v" },
         desc = "Move Block Up",
       },
 
       {
-        "<M-k>",
+        "<C-M-k>",
         ":MoveBlock(-1)<CR>",
         mode = { "v" },
         desc = "Move Block Down",
       },
       {
-        "<M-Up>",
+        "<C-M-Up>",
         ":MoveBlock(-1)<CR>",
         mode = { "v" },
         desc = "Move Block Down",
       },
 
       {
-        "<M-h>",
+        "<C-M-h>",
         ":MoveHBlock(-1)<CR>",
         mode = { "v" },
         desc = "Move Block Left",
       },
       {
-        "<M-Left>",
+        "<C-M-Left>",
         ":MoveHBlock(-1)<CR>",
         mode = { "v" },
         desc = "Move Block Left",
       },
 
       {
-        "<M-l>",
+        "<C-M-l>",
         ":MoveHBlock(1)<CR>",
         mode = { "v" },
         desc = "Move Block Right",
       },
       {
-        "<M-Right>",
+        "<C-M-Right>",
         ":MoveHBlock(1)<CR>",
         mode = { "v" },
         desc = "Move Block Right",
