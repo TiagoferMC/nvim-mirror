@@ -312,55 +312,55 @@ end, {
   desc = "stop search highlight",
 })
 
-keymap.set("n", "<C-H>", function()
+keymap.set("n", "<C-M-h>", function()
   vim.cmd("TmuxNavigateLeft")
 end, {
   desc = "tmux pane left",
 })
 
-keymap.set("n", "<C-Left>", function()
+keymap.set("n", "<C-M-Left>", function()
   vim.cmd("TmuxNavigateLeft")
 end, {
   desc = "tmux pane left",
 })
 
-keymap.set("n", "<C-J>", function()
+keymap.set("n", "<C-M-j>", function()
   vim.cmd("TmuxNavigateDown")
 end, {
   desc = "tmux pane down",
 })
 
-keymap.set("n", "<C-Down>", function()
+keymap.set("n", "<C-M-Down>", function()
   vim.cmd("TmuxNavigateDown")
 end, {
   desc = "tmux pane down",
 })
 
-keymap.set("n", "<C-K>", function()
+keymap.set("n", "<C-M-k>", function()
   vim.cmd("TmuxNavigateUp")
 end, {
   desc = "tmux pane up",
 })
 
-keymap.set("n", "<C-Up>", function()
+keymap.set("n", "<C-M-Up>", function()
   vim.cmd("TmuxNavigateUp")
 end, {
   desc = "tmux pane up",
 })
 
-keymap.set("n", "<C-L>", function()
+keymap.set("n", "<C-M-l>", function()
   vim.cmd("TmuxNavigateRight")
 end, {
   desc = "tmux pane right",
 })
 
-keymap.set("n", "<C-Right>", function()
+keymap.set("n", "<C-M-Right>", function()
   vim.cmd("TmuxNavigateRight")
 end, {
   desc = "tmux pane right",
 })
 
-keymap.set("n", "<C-\\", function()
+keymap.set("n", "<C-M-\\", function()
   vim.cmd("TmuxNavigatePrevious")
 end, {
   desc = "tmux pane previous",
