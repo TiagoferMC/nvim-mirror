@@ -300,6 +300,8 @@ keymap.set("n", "<leader>cb", function()
   )
 end, { desc = "show cursor" })
 
+vim.g.tmux_navigator_no_mappings = 1
+
 keymap.set("n", "<Esc>", function()
   vim.cmd("fclose!")
 end, {
