@@ -228,7 +228,7 @@ keymap.set(
 
 -- Do not move my cursor when joining lines.
 keymap.set("n", "J", function()
-  vim.cmd(("normal! mz%dJ`z"):format(vim.v.count1))
+  vim.cmd(("normal! mz%dJ`z"):format(vim.v.count1 + 1))
   vim.cmd("delmarks z")
 end, {
   desc = "join lines without moving cursor",
@@ -236,11 +236,24 @@ end, {
 
 keymap.set("n", "gJ", function()
   -- we must use `normal!`, otherwise it will trigger recursive mapping
-  vim.cmd(("normal! mz%dgJ`z"):format(vim.v.count1))
+  vim.cmd(("normal! mz%dgJ`z"):format(vim.v.count1 + 1))
   vim.cmd("delmarks z")
 end, {
-  desc = "join lines without moving cursor",
+  desc = "join lines without spaces and without moving cursor",
 })
+
+-- upward joining
+keymap.set("n", "<M-J>", function()
+  local count = vim.v.count1
+  vim.cmd(("normal! mz%dk%dJ`z"):format(count, count + 1))
+  vim.cmd("delmarks z")
+end, { desc = "join with line above" })
+
+keymap.set("n", "g<M-J>", function()
+  local count = vim.v.count1
+  vim.cmd(("normal! mz%dk%dgJ`z"):format(count, count + 1))
+  vim.cmd("delmarks z")
+end, { desc = "join with line above without spaces" })
 
 -- Break inserted text into smaller undo units when we insert some punctuation chars.
 local undo_ch = { ",", ".", "!", "?", ";", ":" }
