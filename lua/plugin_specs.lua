@@ -1061,7 +1061,14 @@ local plugin_specs = {
   --   },
   -- },
   { "tpope/vim-abolish" },
-  { "nvim-mini/mini.nvim", version = false },
+  -- { "nvim-mini/mini.nvim" },
+  {
+    "nvim-mini/mini.align",
+    version = false,
+    config = function()
+      require("mini.align").setup()
+    end,
+  },
 }
 
 if completion_engine == "nvim-cmp" then
