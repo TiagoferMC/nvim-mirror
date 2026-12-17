@@ -1061,6 +1061,7 @@ local plugin_specs = {
   --   },
   -- },
   { "tpope/vim-abolish" },
+  { "nvim-mini/mini.nvim", version = false },
 }
 
 if completion_engine == "nvim-cmp" then
